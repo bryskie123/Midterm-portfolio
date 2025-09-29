@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <h2 class="logo">Menu</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </aside>
+
+  <button class="toggle-btn" id="toggleBtn">☰</button>
+
+  <main class="content">
+    <section id="home" class="section home">
+      <h1> Hi!👋, I'm Roi Bryan Timbreza</h1>
+      <p>A digital creator & problem solver with passion for design and code.</p>
+    </section>
+
+    <section id="about" class="section about">
+      <h2>About Me</h2>
+      <div class="about-box">
+        <!-- FIXED image path -->
+        <img src="{{ url_for('static', filename='1758108954471.jpg') }}" alt="Profile">
+        <p>
+          I'm Roi Bryan, a UI/UX Designer and Web Development with a focus on solving problems through design and technology. 
+          With years of experience in the industry, I've developed a keen eye for detail and a commitment to creating 
+          meaningful experiences that resonate with users.
+        </p>
+      </div>
+    </section>
+
+    <section id="work" class="section work">
+      <h2>My Work</h2>
+      <div class="work-grid">
+        <div class="work-card">
+          <!-- FIXED image path -->
+          <img src="{{ url_for('static', filename='image2-3-1024x717.png') }}" alt="Project 1">
+          <h3>UI/UX Design</h3>
+          <p>Redesign of a modern dashboard with clean user experience.</p>
+        </div>
+        <div class="work-card">
+          <!-- FIXED image path -->
+          <img src="{{ url_for('static', filename='COLOURBOX17639363.jpg') }}" alt="Project 2">
+          <h3>Web Development</h3>
+          <p>Portfolio website built with HTML, CSS, and animations.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script>
+    const toggleBtn = document.getElementById("toggleBtn");
+    const sidebar = document.getElementById("sidebar");
+
+    toggleBtn.addEventListener("click", () => {
+      sidebar.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

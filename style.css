@@ -1,0 +1,137 @@
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 220px;
+  height: 100%;
+  background: #111;
+  color: white;
+  padding: 20px;
+  transition: all 0.5s ease;
+  box-shadow: 2px 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+  padding: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background 0.3s ease;
+}
+
+.sidebar nav a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.toggle-btn {
+  position: fixed;
+  left: 230px;
+  top: 15px;
+  font-size: 22px;
+  background: #111;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: left 0.5s ease;
+  border-radius: 5px;
+}
+
+.sidebar.active {
+  left: -220px;
+}
+
+.sidebar.active + .toggle-btn {
+  left: 10px;
+}
+
+.content {
+  margin-left: 250px;
+  padding: 20px;
+  transition: margin-left 0.5s ease;
+}
+
+.sidebar.active ~ .content {
+  margin-left: 30px;
+}
+
+.section {
+  padding: 50px 0;
+}
+
+.section h1,
+.section h2 {
+  margin-bottom: 20px;
+}
+
+.home {
+  background: #f4f4f4;
+  padding: 50px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.about-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-box img {
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.work-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.work-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+  flex: 1;
+  text-align: center;
+}
+
+.work-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+form button {
+  padding: 10px;
+  background: #111;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: #333;
+}
